@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <style>
+    body {
+      background-color: #000000;
+      color: #fff;
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 10px;
+      padding-bottom: 100px;
+    }
+
+    h1 {
+      margin-top: 30px;  
+      text-align: left;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .thumb-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      max-width: calc(100vw - 300px);
+      margin: 0 auto;
+    }
+
+    .thumb {
+      display: block;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .thumb:hover {
+      transform: scale(1.02);
+    }
+
+    .thumb img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Zoom the GIF a little more by default */
+    .thumb-row .thumb.gif-zoom img {
+      transform: scale(1.05);
+      transform-origin: center;
+    }
+
+    /* Captions */
+    .caption {
+      margin-top: 6px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .caption strong {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .caption span {
+      font-size: 14px;  
+      color: #ccc;
+      font-weight: 400;
+      margin-left: 10px;
+    }
+
+    /* Row for 3 and 4 side by side */
+    .thumb-row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .thumb-row .thumb {
+      flex: 1;
+    }
+
+    /* Empty half block for balance */
+    .thumb-row .empty-half {
+      flex: 1;
+      background: transparent;
+    }
+
+    /* Responsive behavior */
+    @media (max-width: 768px) {
+      .thumb-row {
+        flex-direction: column;
+      }
+      .thumb-row .empty-half {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="thumb-grid">
+
+    <h1>PROJECTS</h1>
+
+    <!-- 1 -->
+    <a href="projects.html?page=1" class="thumb">
+      <img src="assets/thumbnail/v1.png" alt="Digital Illustrations">
+    </a>
+    <div class="caption"><strong>DIGITAL ILLUSTRATIONS</strong> <span>PASSION PROJECTS | COMMISSIONS</span></div>
+
+    <!-- 2 -->
+    <a href="projects.html?page=2" class="thumb">
+      <img src="assets/thumbnail/v2.png" alt="Art Activism">
+    </a>
+    <div class="caption"><strong>ART ACTIVISM</strong> <span>GRAPHIC | VISUAL CAMPAIGNS</span></div>
+
+    <!-- 3 + 4 -->
+    <div class="thumb-row">
+      <div style="flex: 1;">
+        <a href="projects.html?page=3" class="thumb">
+          <img src="assets/thumbnail/v3.png" alt="Creative Direction">
+        </a>
+        <div class="caption" style="margin-top: 26px; margin-bottom: 20px;"><strong>CREATIVE DIRECTION</strong> <span>BRANDING | VISUAL STRATEGY</span></div>
+      </div>
+      <div style="flex: 1;">
+        <a href="projects.html?page=4" class="thumb">
+          <img src="assets/thumbnail/v4.png" alt="Fine Art">
+        </a>
+        <div class="caption" style="margin-top: 26px; margin-bottom: 20px;"><strong>FINE ART</strong> <span>MIXED MEDIA | EXPERIMENTATION</span></div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <a href="projects.html?page=5" class="thumb">
+      <img src="assets/thumbnail/v5.png" alt="Publication Design">
+    </a>
+    <div class="caption"><strong>PUBLICATION DESIGN</strong> <span>LAYOUTS | PRINT SYSTEMS</span></div>
+
+    <!-- 6 -->
+    <a href="projects.html?page=6" class="thumb">
+      <img src="assets/thumbnail/v6.png" alt="Cafe Branding">
+    </a>
+    <div class="caption"><strong>CAFE BRANDING</strong> <span>LOGO | IDENTITY</span></div>
+
+    <!-- 7 -->
+    <a href="projects.html?page=7" class="thumb">
+      <img src="assets/thumbnail/v7.png" alt="Climate Front">
+    </a>
+    <div class="caption"><strong>THE CLIMATE FRONT</strong> <span>ACTIVISM | POSTER SERIES</span></div>
+
+    <!-- 8 -->
+    <a href="projects.html?page=8" class="thumb">
+      <img src="assets/thumbnail/v8.png" alt="Exhibition Design">
+    </a>
+    <div class="caption"><strong>EXHIBITION DESIGN</strong> <span>SPATIAL | WAYFINDING SYSTEMS</span></div>
+
+    <!-- 9 GIF half width -->
+    <div class="thumb-row">
+      <div class="thumb gif-zoom" style="flex: 1; margin-left:40px; margin-top:-20px;">
+        <a href="projects.html?page=9" class="thumb">
+          <img src="assets/thumbnail/v9.gif" alt="Creative Motion">
+        </a>
+        <div class="caption"><strong>MOTION DESIGN</strong> <span>ANIMATED IDENTITY | LOOP</span></div>
+      </div>
+      <div class="empty-half"></div>
+    </div>
+
+  </div>
+</body>
+</html>
